@@ -9,7 +9,7 @@ More recently I got acquainted with LLMs in software development, and I've come 
 embrace them fully: several of my projects are LLM-assisted, and some are
 plainly vibecoded. However, that doesn't make them "slop", or lazily done. On the contrary: not
 micromanaging the code (especially boilerplate, which I hate) leaves me much
-more time for what really matters: the design, maintenance, bug fixing, the
+more time for what really matters: the design, maintenance, bug fixing,
 user interface, packaging and so on. I make every one of them with the utmost
 care and love.
 
