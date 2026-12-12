@@ -41,5 +41,5 @@ incentivizing the use of these systems.
 
 ## Elsewhere
 
-- YouTube: [Linux Games BR](https://youtube.com/@LinuxGamesBR)
-- GitLab: [linuxgamesbr](https://gitlab.com/linuxgamesbr)
+- YouTube: [Linux Games BR](https://youtube.com/@LinuxGamesBR) - I showcase many of my projects on this youtube channel, so you might want to subscribe to it to be updated on them.
+- GitLab: [linuxgamesbr](https://gitlab.com/linuxgamesbr) - for my gaming telegram groups
