@@ -1,16 +1,45 @@
-## Hi there 👋
+# Hi, I'm Patola
 
-<!--
-**Patola/Patola** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Linux gamer · VR enthusiast · 3D maker · open source addict**
 
-Here are some ideas to get you started:
+I'm an enthusiast of Linux and games, especially virtual reality games, with
+a long history of contributions to free and open source software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+More recently I got acquainted with LLMs in software development, and I've come to
+embrace them fully: several of my projects are LLM-assisted, and some are
+plainly vibecoded. However, that doesn't make them "slop", or lazily done. On the contrary: not
+micromanaging the code (especially boilerplate, which I hate) leaves me much
+more time for what really matters: the design, maintenance, bug fixing, the
+user interface, packaging and so on. I make every one of them with the utmost
+care and love.
+
+All of them, without exception, are free and open source: I truly believe
+it's the only ethical way to make software. And most of them are Linux-only,
+because I think proprietary operating systems are a scourge on the computing
+world, something that corrupted and tainted the trajectory of computer science
+which would be much better today without them. That's why my projects try to avoid
+incentivizing the use of these systems.
+
+## My projects on GitHub
+
+| Project | What it is | Built with | License | Activity | Status / how I got here |
+|---|---|---|---|---|---|
+| [**X4VRMOD**](https://github.com/Patola/X4VRMOD) | A VR mod for X4: Foundations on Linux | C++ | GPL-3.0 | ![release](https://img.shields.io/github/v/release/Patola/X4VRMOD?label=release) ![stars](https://img.shields.io/github/stars/Patola/X4VRMOD?label=%E2%98%85&style=flat) ![last commit](https://img.shields.io/github/last-commit/Patola/X4VRMOD?label=updated) | … |
+| [**JKXRL**](https://github.com/Patola/JKXRL) | Jedi Knight games on OpenXR headsets, Linux-only, with Vulkan and SDL3; a fork of Team Beef's [JKXR](https://github.com/Team-Beef-Studios/JKXR) | C++ | GPL-2.0 | ![release](https://img.shields.io/github/v/release/Patola/JKXRL?label=release) ![stars](https://img.shields.io/github/stars/Patola/JKXRL?label=%E2%98%85&style=flat) ![last commit](https://img.shields.io/github/last-commit/Patola/JKXRL?label=updated) | … |
+| [**vrturner**](https://github.com/Patola/vrturner) | A small utility for Linux VR that allows joystick turning in OpenXR and OpenVR games | Rust, Qt 6 | GPL-3.0 | ![release](https://img.shields.io/github/v/release/Patola/vrturner?label=release) ![stars](https://img.shields.io/github/stars/Patola/vrturner?label=%E2%98%85&style=flat) ![last commit](https://img.shields.io/github/last-commit/Patola/vrturner?label=updated) | … |
+| [**Proton Renegade**](https://github.com/Patola/Proton/tree/proton-renegade) | A fork of Valve's [Proton](https://github.com/ValveSoftware/Proton) that accepts renegade (e.g. LLM) patches | C++ | Proton's (mixed) | ![release](https://img.shields.io/github/v/release/Patola/Proton?label=release) ![stars](https://img.shields.io/github/stars/Patola/Proton?label=%E2%98%85&style=flat) ![last commit](https://img.shields.io/github/last-commit/Patola/Proton?label=updated) | … |
+| [**sc-controller-cc**](https://github.com/Patola/sc-controller-cc) | User-mode driver and GTK3 GUI for game controllers, including but not limited to the Steam Controller; coded by Claude Code | Python | GPL-2.0 | ![release](https://img.shields.io/github/v/release/Patola/sc-controller-cc?label=release) ![stars](https://img.shields.io/github/stars/Patola/sc-controller-cc?label=%E2%98%85&style=flat) ![last commit](https://img.shields.io/github/last-commit/Patola/sc-controller-cc?label=updated) | … |
+| [**MotherVRL**](https://github.com/Patola/MotherVRL) | A fork of [MotherVR](https://github.com/Nibre/MotherVR) that brings this Alien: Isolation VR mod to Linux | Python | MIT (its patchers; the mod DLLs they edit are proprietary) | ![release](https://img.shields.io/github/v/release/Patola/MotherVRL?label=release) ![stars](https://img.shields.io/github/stars/Patola/MotherVRL?label=%E2%98%85&style=flat) ![last commit](https://img.shields.io/github/last-commit/Patola/MotherVRL?label=updated) | … |
+| [**ebook**](https://github.com/Patola/ebook) | *Livro de Impressão 3D*: a book on 3D printing in Portuguese, written in AsciiDoc | AsciiDoc | CC BY-SA 4.0 | ![stars](https://img.shields.io/github/stars/Patola/ebook?label=%E2%98%85&style=flat) ![last commit](https://img.shields.io/github/last-commit/Patola/ebook?label=updated) | … |
+
+## My projects on GitLab
+
+| Project | What it is | Built with | License | Activity | Status / how I got here |
+|---|---|---|---|---|---|
+| [**ajudadora**](https://gitlab.com/linuxgamesbr/ajudadora) | A Telegram group companion bot with a personality: she mocks "bom dia" greetings, corrects Portuguese (and English) with configurable rules, drops sarcastic replies and deletes anonymous-channel spam | Python | GPL-2.0-or-later | ![stars](https://img.shields.io/gitlab/stars/linuxgamesbr/ajudadora?label=%E2%98%85&style=flat) ![last commit](https://img.shields.io/gitlab/last-commit/linuxgamesbr/ajudadora?label=updated) | … |
+| [**Envision-WiVRn**](https://gitlab.com/linuxgamesbr/envision-wivrn) | A fork of [Envision](https://gitlab.com/gabmus/envision) that brings back WiVRn, which was removed from it | Rust | AGPL-3.0 | ![release](https://img.shields.io/gitlab/v/release/linuxgamesbr/envision-wivrn?label=release) ![stars](https://img.shields.io/gitlab/stars/linuxgamesbr/envision-wivrn?label=%E2%98%85&style=flat) ![last commit](https://img.shields.io/gitlab/last-commit/linuxgamesbr/envision-wivrn?label=updated) | … |
+
+## Elsewhere
+
+- YouTube: [Linux Games BR](https://youtube.com/@LinuxGamesBR)
+- GitLab: [linuxgamesbr](https://gitlab.com/linuxgamesbr)
